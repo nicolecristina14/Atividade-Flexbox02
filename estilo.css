@@ -74,3 +74,15 @@ h1 {
     align-items: center;
     flex-direction: row;
 }
+.container-exercicioB{
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-start;
+    flex-direction: column;
+}
+.container-desafio{
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-start;
+    flex-direction: row;
+}
